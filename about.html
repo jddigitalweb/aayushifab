@@ -874,10 +874,76 @@ ul { list-style: none; margin: 0; padding: 0; }
 .split-img--end { justify-self: end; aspect-ratio: 4 / 3; }
 
 /* ============================================================
+   COMPLIANCE SECTION
+   ============================================================ */
+.compliance-section {
+  background: var(--color-bg-soft);
+  padding: 100px 0 108px;
+  border-top: 1px solid var(--color-line);
+}
+.compliance-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-pad);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+}
+.compliance-eyebrow {
+  font-family: var(--font-body);
+  font-size: calc(0.72rem + 4px);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-sage-deep);
+  margin: 0 0 16px 0;
+}
+.compliance-heading {
+  font-family: 'Montserrat', var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  color: #111111;
+  margin: 0 0 24px 0;
+}
+.compliance-heading .text-sage {
+  color: var(--color-sage);
+}
+.compliance-desc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-ink-soft);
+  margin: 0;
+  text-align: justify;
+}
+.compliance-media {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #EAEFE7;
+  border: 1px solid rgba(28, 36, 32, 0.08);
+  box-shadow: 0 24px 64px rgba(28, 36, 32, 0.10);
+}
+.compliance-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 900px) {
+  .compliance-section { padding: 72px 0 80px; }
+  .compliance-inner { grid-template-columns: 1fr; gap: 40px; }
+}
+
+/* ============================================================
    SCALE & OPERATIONS SECTION (Interactive Facility Slider)
    ============================================================ */
 .scale-section {
-  background: var(--color-bg-soft);
+  background: var(--color-bg);
   padding: 104px 0 112px;
   border-top: 1px solid var(--color-line);
   overflow: hidden;
@@ -1213,7 +1279,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   display: flex;
   gap: 60px;
   width: max-content;
-  animation: scroll-buyers 40s linear infinite;
+  animation: scroll-buyers 65s linear infinite;
 }
 .buyers-track:hover {
   animation-play-state: paused;
@@ -1493,7 +1559,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 <!-- HEADER (verbatim — aria-current on About) -->
 <header class="site-header" id="site-header">
   <div class="header-inner">
-    <a href="index.html" class="wordmark" aria-label="Aayushi Fab &mdash; home">AAYUSHI&nbsp;FAB</a>
+    <a href="index.html" class="wordmark" aria-label="Aayushi Fab &mdash; home" style="display: inline-flex; align-items: center; gap: 10px;"><img src="assets/company logo.jpeg" alt="Aayushi Fab logo" style="height: 36px; width: auto; display: block; object-fit: contain;" /><span>AAYUSHI&nbsp;FAB</span></a>
     <nav class="main-nav" aria-label="Primary navigation">
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" id="nav-toggle">
         <span></span><span></span><span></span>
@@ -1618,6 +1684,31 @@ ul { list-style: none; margin: 0; padding: 0; }
         </div>
       </div>
 
+    </div>
+  </section>
+
+
+  <!-- COMPLIANCE SECTION -->
+  <section class="compliance-section" id="compliance" aria-labelledby="compliance-heading">
+    <div class="compliance-inner">
+      <div class="compliance-content">
+        <p class="compliance-eyebrow">Compliance</p>
+        <h2 class="compliance-heading" id="compliance-heading">
+          Open-audit culture.<br><span class="text-sage">Model factory</span> standards.
+        </h2>
+        <p class="compliance-desc">
+          Our commitment towards sustainability results in our adherence of an open-audit culture at our manufacturing facility &ndash; unlike some of the bigger mills which conceal, shut-down operations during audits, we are welcoming of unannounced audits. It is our endeavour to be a model factory for all our retail-partners who follow our progress closely through the Worldly Platform.
+        </p>
+      </div>
+      <div class="compliance-media">
+        <img
+          src="assets/images/factory compliance.webp"
+          alt="Clean, organized manufacturing floor at Aayushi Fab"
+          width="800"
+          height="600"
+          loading="lazy"
+        />
+      </div>
     </div>
   </section>
 
@@ -1903,34 +1994,50 @@ ul { list-style: none; margin: 0; padding: 0; }
       <div class="buyers-slider">
         <div class="buyers-track">
           <!-- First Set -->
-          <div class="buyer-logo"><img src="assets/logos/inditex.png" alt="Inditex" /></div>
-          <div class="buyer-logo"><img src="assets/logos/next.png" alt="Next" /></div>
-          <div class="buyer-logo"><img src="assets/logos/s oliver.svg" alt="S.Oliver" /></div>
-          <div class="buyer-logo"><img src="assets/logos/h&m kids.jpg" alt="H&M Kids" /></div>
-          <div class="buyer-logo"><img src="assets/logos/riverisland.png" alt="River Island" /></div>
-          <div class="buyer-logo"><img src="assets/logos/walmart.webp" alt="Walmart" /></div>
-          <div class="buyer-logo"><img src="assets/logos/new look.png" alt="New Look" /></div>
-          <div class="buyer-logo"><img src="assets/logos/topshop.png" alt="Topshop" /></div>
-          <div class="buyer-logo"><img src="assets/logos/monsoon accessorize.jpg" alt="Monsoon Accessorize" /></div>
-          <div class="buyer-logo"><img src="assets/logos/kmart.webp" alt="Kmart" /></div>
-          <div class="buyer-logo"><img src="assets/logos/vero moda.png" alt="Vero Moda" /></div>
-          <div class="buyer-logo"><img src="assets/logos/target.png" alt="Target" /></div>
-          <div class="buyer-logo"><img src="assets/logos/ca.png" alt="C&A" /></div>
+          <div class="buyer-logo"><img src="assets/clients/Woolworths-logo.webp" alt="Woolworths" /></div>
+          <div class="buyer-logo"><img src="assets/clients/kiabi.webp" alt="KIABI" /></div>
+          <div class="buyer-logo"><img src="assets/clients/mango.webp" alt="MANGO" /></div>
+          <div class="buyer-logo"><img src="assets/clients/kohls.png" alt="Kohl's" /></div>
+          <div class="buyer-logo"><img src="assets/clients/george.png" alt="GEORGE" /></div>
+          <div class="buyer-logo"><img src="assets/clients/next.png" alt="NEXT" /></div>
+          <div class="buyer-logo"><img src="assets/clients/boden.webp" alt="Boden" /></div>
+          <div class="buyer-logo"><img src="assets/clients/Abercrombie_&_Fitch_logo.svg.webp" alt="Abercrombie &amp; Fitch" /></div>
+          <div class="buyer-logo"><img src="assets/clients/American-Eagle-Logo-1985.jpg" alt="American Eagle Outfitters" /></div>
+          <div class="buyer-logo"><img src="assets/clients/h&m.webp" alt="H&amp;M" /></div>
+          <div class="buyer-logo"><img src="assets/clients/primark.png" alt="Primark" /></div>
+          <div class="buyer-logo"><img src="assets/clients/j-crew-logo.png" alt="J.Crew" /></div>
+          <div class="buyer-logo"><img src="assets/clients/riverisland.png" alt="River Island" /></div>
+          <div class="buyer-logo"><img src="assets/clients/lindex.webp" alt="Lindex" /></div>
+          <div class="buyer-logo"><img src="assets/clients/kappahl.webp" alt="Kappahl" /></div>
+          <div class="buyer-logo"><img src="assets/clients/inditex.png" alt="Inditex" /></div>
+          <div class="buyer-logo"><img src="assets/clients/new look.png" alt="New Look" /></div>
+          <div class="buyer-logo"><img src="assets/clients/kmart.webp" alt="Kmart" /></div>
+          <div class="buyer-logo"><img src="assets/clients/monsoon accessorize.jpg" alt="Monsoon" /></div>
+          <div class="buyer-logo"><img src="assets/clients/vero moda.png" alt="Vero Moda" /></div>
+          <div class="buyer-logo"><img src="assets/clients/lands end.png" alt="Lands' End" /></div>
 
           <!-- Duplicate Set for infinite scroll -->
-          <div class="buyer-logo"><img src="assets/logos/inditex.png" alt="Inditex" /></div>
-          <div class="buyer-logo"><img src="assets/logos/next.png" alt="Next" /></div>
-          <div class="buyer-logo"><img src="assets/logos/s oliver.svg" alt="S.Oliver" /></div>
-          <div class="buyer-logo"><img src="assets/logos/h&m kids.jpg" alt="H&M Kids" /></div>
-          <div class="buyer-logo"><img src="assets/logos/riverisland.png" alt="River Island" /></div>
-          <div class="buyer-logo"><img src="assets/logos/walmart.webp" alt="Walmart" /></div>
-          <div class="buyer-logo"><img src="assets/logos/new look.png" alt="New Look" /></div>
-          <div class="buyer-logo"><img src="assets/logos/topshop.png" alt="Topshop" /></div>
-          <div class="buyer-logo"><img src="assets/logos/monsoon accessorize.jpg" alt="Monsoon Accessorize" /></div>
-          <div class="buyer-logo"><img src="assets/logos/kmart.webp" alt="Kmart" /></div>
-          <div class="buyer-logo"><img src="assets/logos/vero moda.png" alt="Vero Moda" /></div>
-          <div class="buyer-logo"><img src="assets/logos/target.png" alt="Target" /></div>
-          <div class="buyer-logo"><img src="assets/logos/ca.png" alt="C&A" /></div>
+          <div class="buyer-logo"><img src="assets/clients/Woolworths-logo.webp" alt="Woolworths" /></div>
+          <div class="buyer-logo"><img src="assets/clients/kiabi.webp" alt="KIABI" /></div>
+          <div class="buyer-logo"><img src="assets/clients/mango.webp" alt="MANGO" /></div>
+          <div class="buyer-logo"><img src="assets/clients/kohls.png" alt="Kohl's" /></div>
+          <div class="buyer-logo"><img src="assets/clients/george.png" alt="GEORGE" /></div>
+          <div class="buyer-logo"><img src="assets/clients/next.png" alt="NEXT" /></div>
+          <div class="buyer-logo"><img src="assets/clients/boden.webp" alt="Boden" /></div>
+          <div class="buyer-logo"><img src="assets/clients/Abercrombie_&_Fitch_logo.svg.webp" alt="Abercrombie &amp; Fitch" /></div>
+          <div class="buyer-logo"><img src="assets/clients/American-Eagle-Logo-1985.jpg" alt="American Eagle Outfitters" /></div>
+          <div class="buyer-logo"><img src="assets/clients/h&m.webp" alt="H&amp;M" /></div>
+          <div class="buyer-logo"><img src="assets/clients/primark.png" alt="Primark" /></div>
+          <div class="buyer-logo"><img src="assets/clients/j-crew-logo.png" alt="J.Crew" /></div>
+          <div class="buyer-logo"><img src="assets/clients/riverisland.png" alt="River Island" /></div>
+          <div class="buyer-logo"><img src="assets/clients/lindex.webp" alt="Lindex" /></div>
+          <div class="buyer-logo"><img src="assets/clients/kappahl.webp" alt="Kappahl" /></div>
+          <div class="buyer-logo"><img src="assets/clients/inditex.png" alt="Inditex" /></div>
+          <div class="buyer-logo"><img src="assets/clients/new look.png" alt="New Look" /></div>
+          <div class="buyer-logo"><img src="assets/clients/kmart.webp" alt="Kmart" /></div>
+          <div class="buyer-logo"><img src="assets/clients/monsoon accessorize.jpg" alt="Monsoon" /></div>
+          <div class="buyer-logo"><img src="assets/clients/vero moda.png" alt="Vero Moda" /></div>
+          <div class="buyer-logo"><img src="assets/clients/lands end.png" alt="Lands' End" /></div>
         </div>
       </div>
     </div>
