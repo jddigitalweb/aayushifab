@@ -242,6 +242,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 
 .cert-card {
+  position: relative;
   background: var(--color-bg);
   border: 1px solid var(--color-line);
   border-radius: 16px;
@@ -251,6 +252,17 @@ ul { list-style: none; margin: 0; padding: 0; }
   transition: transform 0.22s ease, border-color 0.22s ease;
 }
 .cert-card:hover { transform: translateY(-4px); border-color: var(--color-sage); }
+.cert-card-link {
+  color: inherit;
+  text-decoration: none;
+}
+.cert-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  z-index: 1;
+}
 
 .cert-badge-wrap {
   margin-bottom: 26px;
@@ -291,6 +303,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 
 .btn-read-more {
+  position: relative;
+  z-index: 2;
   background: none;
   border: none;
   color: var(--color-sage-deep);
@@ -596,7 +610,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   <!-- PAGE BANNER / INTRO BAND -->
   <section class="cert-hero" aria-label="Certifications Overview">
     <div class="cert-hero-media">
-      <img src="assets/images/certifications.jpg" alt="Verified sustainability standards and accreditations" width="1600" height="900" />
+      <img src="assets/images/heroes/certifications.jpg" alt="Verified sustainability standards and accreditations" width="1600" height="900" />
       <div class="cert-hero-overlay" aria-hidden="true"></div>
     </div>
     <div class="cert-hero-body">
@@ -624,7 +638,7 @@ ul { list-style: none; margin: 0; padding: 0; }
           <div class="cert-badge-wrap">
             <img src="assets/logos/oeko-tex.png" alt="OEKO-TEX Standard 100 certificate badge" style="max-width:100%;max-height:80px;object-fit:contain;" />
           </div>
-          <h3 class="cert-card-heading" id="cert-oeko-title">OEKO-TEX&reg; Standard 100 &ndash; Annex 6 Class I</h3>
+          <h3 class="cert-card-heading" id="cert-oeko-title"><a class="cert-card-link" href="https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100/" target="_blank" rel="noopener noreferrer">OEKO-TEX&reg; Standard 100 &ndash; Annex 6 Class I</a></h3>
           <p class="cert-card-caption">Certificate no. 20.HIN.22445 HOHENSTEIN HTTI. Rigorously tested to ensure all manufactured fabrics are free from harmful chemical substances and ecologically safe.</p>
         </article>
 
@@ -633,7 +647,7 @@ ul { list-style: none; margin: 0; padding: 0; }
           <div class="cert-badge-wrap">
             <img src="assets/logos/sedex-smeta.jpg" alt="SMETA by SEDEX audit seal" style="max-width:100%;max-height:80px;object-fit:contain;" />
           </div>
-          <h3 class="cert-card-heading" id="cert-smeta-title">SMETA by SEDEX</h3>
+          <h3 class="cert-card-heading" id="cert-smeta-title"><a class="cert-card-link" href="https://www.sedex.com/solutions/smeta-audit/" target="_blank" rel="noopener noreferrer">SMETA by SEDEX</a></h3>
           <p class="cert-card-caption">Sedex Members Ethical Trade Audit verifying responsible business practices across labor standards, health &amp; safety, environment, and business ethics.</p>
         </article>
 
@@ -642,7 +656,7 @@ ul { list-style: none; margin: 0; padding: 0; }
           <div class="cert-badge-wrap">
             <img src="assets/logos/incheck_zdhc.png" alt="InCheck by ZDHC certification logo" style="max-width:100%;max-height:80px;object-fit:contain;" />
           </div>
-          <h3 class="cert-card-heading" id="cert-zdhc-title">InCheck by ZDHC</h3>
+          <h3 class="cert-card-heading" id="cert-zdhc-title"><a class="cert-card-link" href="https://www.zdhc-gateway.com/reports/incheck" target="_blank" rel="noopener noreferrer">InCheck by ZDHC</a></h3>
           <p class="cert-card-caption">Verified chemical inventory management and conformance to ZDHC Manufacturing Restricted Substances List (MRSL) guidelines for cleaner textile production.</p>
         </article>
 
@@ -651,7 +665,7 @@ ul { list-style: none; margin: 0; padding: 0; }
           <div class="cert-badge-wrap">
             <img src="assets/logos/socail & labor convergence.png" alt="Social & Labor Convergence Program (SLCP) badge" style="max-width:100%;max-height:80px;object-fit:contain;" />
           </div>
-          <h3 class="cert-card-heading" id="cert-slcp-title">Social &amp; Labor Convergence Program</h3>
+          <h3 class="cert-card-heading" id="cert-slcp-title"><a class="cert-card-link" href="https://slconvergence.org/" target="_blank" rel="noopener noreferrer">Social &amp; Labor Convergence Program</a></h3>
           <p class="cert-card-caption">Converged Assessment Framework measuring working conditions and social performance across our manufacturing operations with transparent third-party verification.</p>
         </article>
 
@@ -660,7 +674,7 @@ ul { list-style: none; margin: 0; padding: 0; }
           <div class="cert-badge-wrap">
             <img src="assets/logos/higg index.png" alt="Higg Index verified assessment seal" style="max-width:100%;max-height:80px;object-fit:contain;" />
           </div>
-          <h3 class="cert-card-heading" id="cert-higg-title">Higg Index</h3>
+          <h3 class="cert-card-heading" id="cert-higg-title"><a class="cert-card-link" href="https://www.sgs.com/en-in/services/higg-index-verification" target="_blank" rel="noopener noreferrer">Higg Index</a></h3>
           <div class="cert-caption-container">
             <p class="cert-card-caption clamp-text" id="higg-desc">Verified module under the Sustainable Apparel Coalition, demonstrating measurable compliance with fair labor practices, workplace safety, and social responsibility (Completed 2021-10-22).</p>
             <button class="btn-read-more" aria-expanded="false" aria-controls="higg-desc" onclick="toggleReadMore(this, 'higg-desc')">Read more</button>
@@ -672,7 +686,7 @@ ul { list-style: none; margin: 0; padding: 0; }
           <div class="cert-badge-wrap">
             <img src="assets/logos/lenzing.png" alt="Lenzing logo" style="max-width:100%;max-height:80px;object-fit:contain;" />
           </div>
-          <h3 class="cert-card-heading" id="cert-lenzing-title">Lenzing</h3>
+          <h3 class="cert-card-heading" id="cert-lenzing-title"><a class="cert-card-link" href="https://www.lenzing.com/people-planet/transparency/" target="_blank" rel="noopener noreferrer">Lenzing</a></h3>
           <p class="cert-card-caption">Certified partnership using responsibly sourced, botanic-origin cellulosic fibers engineered for circularity, comfort, and lower environmental impact.</p>
         </article>
 
@@ -681,7 +695,7 @@ ul { list-style: none; margin: 0; padding: 0; }
           <div class="cert-badge-wrap">
             <img src="assets/logos/livaeco.png" alt="Livaeco logo" style="max-width:100%;max-height:80px;object-fit:contain;" />
           </div>
-          <h3 class="cert-card-heading" id="cert-livaeco-title">Livaeco</h3>
+          <h3 class="cert-card-heading" id="cert-livaeco-title"><a class="cert-card-link" href="https://www.livabybirlacellulose.com/business/certificates" target="_blank" rel="noopener noreferrer">Livaeco</a></h3>
           <p class="cert-card-caption">Traceable, eco-enhanced cellulose fibers sourced from certified sustainable forests, reducing water consumption and greenhouse gas emissions across the value chain.</p>
         </article>
 
@@ -690,7 +704,7 @@ ul { list-style: none; margin: 0; padding: 0; }
           <div class="cert-badge-wrap">
             <img src="assets/logos/grs.png" alt="Global Recycled Standard (GRS) certification seal" style="max-width:100%;max-height:80px;object-fit:contain;" />
           </div>
-          <h3 class="cert-card-heading" id="cert-grs-title">Global Recycled Standard</h3>
+          <h3 class="cert-card-heading" id="cert-grs-title"><a class="cert-card-link" href="https://www.scsglobalservices.com/services/global-recycled-standard" target="_blank" rel="noopener noreferrer">Global Recycled Standard</a></h3>
           <p class="cert-card-caption">All Aayushi Fab facilities are GRS certified, underpinning our sustainable recycled polyester fabric production and preferred-buyer status for certified recycled yarns.</p>
         </article>
 
